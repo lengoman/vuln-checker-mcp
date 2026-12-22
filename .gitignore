@@ -1,0 +1,11 @@
+# Compiled binary
+/vuln-checker-mcp
+
+# JetBrains IDE files
+.idea/
+*.iml
+
+# OS / Go test artifacts
+.DS_Store
+*.test
+*.out
