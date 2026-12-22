@@ -35,9 +35,35 @@ Findings are deduplicated across datasources via Union-Find on vulnerability IDs
 
 Also exposes the MCP resource **`vuln://datasources`** returning JSON metadata for all configured datasources.
 
-## Build
+## Install
 
 Requires Go 1.27+ (or adjust `go.mod` as needed).
+
+### One-line install (GitHub)
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/lengoman/vuln-checker-mcp/main/install.sh | sh
+```
+
+Install into a custom directory:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/lengoman/vuln-checker-mcp/main/install.sh | sh -s -- --dir /usr/local/bin
+```
+
+Or using `INSTALL_DIR`:
+
+```bash
+INSTALL_DIR=/usr/local/bin curl -fsSL https://raw.githubusercontent.com/lengoman/vuln-checker-mcp/main/install.sh | sh
+```
+
+### From a local checkout
+
+```bash
+./install.sh
+```
+
+Or build manually:
 
 ```bash
 go build -o vuln-checker-mcp .
